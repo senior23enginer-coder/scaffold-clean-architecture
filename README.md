@@ -586,3 +586,21 @@ Usage analytics may include the following information:
 # Whats Next?
 
 Read more  [About Clean Architecure](https://medium.com/bancolombia-tech/clean-architecture-aislando-los-detalles-4f9530f35d7a)
+
+## Ficha del proyecto
+
+Fork del plugin Gradle de Bancolombia para generar aplicaciones Java con arquitectura limpia.
+
+### Contenido
+
+- [src](./src), [examples-ca](./examples-ca), [config](./config), [gradle](./gradle), [build.gradle](./build.gradle), [examples-ca/s3-example/build.gradle](./examples-ca/s3-example/build.gradle), [examples-ca/example-mongo/build.gradle](./examples-ca/example-mongo/build.gradle), [examples-ca/example-r2dbc/build.gradle](./examples-ca/example-r2dbc/build.gradle), [examples-ca/example-redis/build.gradle](./examples-ca/example-redis/build.gradle).
+
+### Uso
+
+Consulta [build.gradle](./build.gradle) para conocer el entorno Java, los plugins y las tareas Gradle del proyecto.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/senior23enginer/scaffold-clean-architecture)
+- [Proyecto del que deriva](https://github.com/bancolombia/scaffold-clean-architecture)
+- Licencia de origen en [LICENSE](./LICENSE).
